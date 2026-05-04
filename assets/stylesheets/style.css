@@ -1,0 +1,59 @@
+.container {
+    width: 538px;
+    width: 700px;
+    width: 100%;
+}
+section, aside {
+    margin: 10px;
+}
+section {
+    float: left;
+    width: 340px;
+}
+aside {
+    float: right;
+    width: 158px;
+}
+
+
+
+section, aside {
+    margin: 1.858736059%; /*  10px ÷ 538px = .018587361 */
+}
+section {
+    float: left;
+    width: 63.197026%;    /* 340px ÷ 538px = .63197026 */   
+}
+aside {
+    float: right;
+    width: 29.3680297%;  /* 158px ÷ 538px = .293680297 */
+}
+
+
+/* when viewed on small (mobile) devices, the section and aside now stack on top of each other */
+@media all and (max-width: 420px) {
+    section, aside {
+        float: none;
+        width: auto;
+    }
+}
+
+
+section,
+aside {
+    margin: 1.858736059%;
+}
+@media all and (min-width: 420px) {
+    .container {
+        max-width: 538px;
+    }
+    section {
+        float: left;
+        width: 63.197026%;
+    }
+    aside {
+        float: right;
+        width: 29.3680297%;
+    }
+}
+
